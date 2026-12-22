@@ -1,2 +1,0 @@
-# RetailStory_PowerBI_Project
-RetailStory_PowerBI_Project Description
